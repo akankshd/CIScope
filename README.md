@@ -4,7 +4,7 @@ CS410 Text Information Systems, Fall 2026. Akanksh Divyananda (asd18), solo proj
 
 CIScope searches past CI failures. Paste an error message from a failed GitHub Actions run and it returns similar past failures, the failure cluster it most likely belongs to, and the flakiest tests in the dataset.
 
-CI logs are long and full of paths, timestamps, hex addresses and identifiers that change between runs, so developers keep re-investigating failures that have happened before. The question behind the project: **for this kind of text, does lexical retrieval (BM25), semantic retrieval (embeddings) or a hybrid work best, and does log normalization help?**
+CI logs are long and full of paths, timestamps, hex addresses and identifiers that change between runs, so developers keep re-investigating failures that have happened before. 
 
 ## Setup and running
 
