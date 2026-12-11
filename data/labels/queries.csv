@@ -1,0 +1,21 @@
+query_id,query_text,root_cause_label
+q01,the static type checker is complaining about a function returning the wrong type,type-check-error
+q02,mypy found incompatible types in an assignment,type-check-error
+q03,tests blow up because a library warns that a class will be removed in a future release,deprecation-warning-as-error
+q04,pytest says an internal alias is going away in the next major version,deprecation-warning-as-error
+q05,the formatter wants to change whitespace in some files so the style check fails,lint-formatting
+q06,pre-commit rewrote files and the job failed because of it,lint-formatting
+q07,test coverage dropped just below the required one hundred percent,coverage-threshold
+q08,a couple of lines are not covered by tests so the coverage gate fails,coverage-threshold
+q09,compiling the rust extension wheel failed during install,build-failure
+q10,the summary job is red only because another required job failed,upstream-job-failed
+q11,the gate job reports that one of its dependent jobs did not succeed,upstream-job-failed
+q12,email address validation now returns different error messages than the tests expect,email-validator-behavior-change
+q13,the local test web server never came up in time,test-server-startup-timeout
+q14,the fixture that starts the uvicorn server times out before tests run,test-server-startup-timeout
+q15,sentry telemetry test collected the wrong number of transaction events,assertion-telemetry-events
+q16,an empty POST request now sends a multipart body and headers do not match,assertion-request-content-mismatch
+q17,certificate subject alternative names cannot be empty after upgrading cryptography,cryptography-api-change
+q18,pytest cannot even import the test module because of broken python syntax,syntax-error
+q19,the tutorial tests fail because a folder for static assets is missing,missing-test-file-or-dir
+q20,clippy rejects a closure that could be replaced by a method reference,rust-clippy-error

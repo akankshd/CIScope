@@ -1,0 +1,11 @@
+cluster_id,size,top_terms,central_failure_id,central_first_line,repos
+16,68,"required, succeed, outputs, test, success",f_000330,Metadata: read,"fastapi/fastapi (50), pydantic/pydantic (18)"
+0,62,"function, line, _subprocess, items, kwargs",f_000377,[gw0] linux -- Python 3.11.18 /opt/hostedtoolcache/Python/3.11.18/x64/bin/python,"fastapi/fastapi (53), pydantic/pydantic (5), encode/httpx (4)"
+26,52,"checking, v0, v1, v2, compiling",f_000238,Checking bitvec v1.0.1,pydantic/pydantic (52)
+10,43,"checking, pre, commit, test_networks, example",f_000154,Checking indexmap v2.14.2,"pydantic/pydantic (35), psf/requests (6), fastapi/fastapi (2)"
+9,35,"bigint, cargo, rs, build, error",f_000128,are incorrect,pydantic/pydantic (35)
+12,24,"foobar, param, address, example, com",f_000070,"('foobar', 'An email address must have an @-sign.'),",pydantic/pydantic (24)
+7,17,"static_dir, static, self, client, rmdir",f_000301,[gw1] linux -- Python 3.15.2 /home/runner/work/fastapi/fastapi/.venv/bin/python,fastapi/fastapi (17)
+6,15,"expression, x64, grep, mkdocs, httpx",f_000036,0.0 hyperframe-6.1.0 id-1.6.1 idna-3.20 importlib-metadata-10.2.0 iniconfig-2.3.1 jaraco.classes-3.4.0 jaraco.context-6.1.2 jaraco.functools-4.6.0 jeepney-0.9.0,"encode/httpx (13), pydantic/pydantic (1), fastapi/fastapi (1)"
+2,14,"server, testserver, thread, config, timeouterror",f_000053,ERROR at setup of test_stream_request[asyncio],encode/httpx (14)
+4,12,"test_translate, translate, import_module, level, __init__",f_000419,ERROR collecting scripts/tests/test_translate.py,"fastapi/fastapi (7), psf/requests (5)"

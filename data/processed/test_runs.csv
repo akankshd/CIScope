@@ -1,0 +1,212 @@
+repo,test_name,commit_sha,run_id,run_attempt,job_name,timestamp,outcome
+psf/requests,tests/test_requests.py::TestRequests::test_https_warnings,aa845aeab828a3975b3e4c2e6c4f1c9e9094e2af,47872166971,1,urllib3 1.x,2026-12-07T16:54:22Z,fail
+psf/requests,tests/test_requests.py::TestRequests::test_https_warnings,aa845aeab828a3975b3e4c2e6c4f1c9e9094e2af,47872146660,1,urllib3 1.x,2026-12-07T16:54:16Z,fail
+psf/requests,tests/test_requests.py::TestRequests::test_https_warnings,4b650316eeb7c1943dfc327a606d0ab38db360fb,47871792871,1,urllib3 1.x,2026-12-07T16:52:31Z,fail
+psf/requests,tests/test_requests.py::TestRequests::test_https_warnings,4b650316eeb7c1943dfc327a606d0ab38db360fb,47871778475,1,urllib3 1.x,2026-12-07T16:52:27Z,fail
+psf/requests,tests/test_requests.py::TestRequests::test_https_warnings,76dfda3dbbe33933fa68700320ad889a3b97aa6a,47222490167,1,urllib3 1.x,2026-12-03T22:56:12Z,fail
+encode/httpx,test_digest_auth_case_insensitive_params,5cd5c7050ca915faeaa90978eb29aafe900c2311,47524004352,1,Python 3.14,2026-12-05T13:15:24Z,fail
+encode/httpx,test_httpcore_exception_mapping,c7086b80fd317493e3679f6253b0f233d6dea2d0,46307152808,1,Python 3.14,2026-11-29T20:33:16Z,fail
+encode/httpx,test_auth,19c40efc430becd3815eccb9ce8bf7f5634e3fc7,45990683620,1,Python 3.14,2026-11-27T11:27:56Z,fail
+encode/httpx,test_empty_request[asyncio],19c40efc430becd3815eccb9ce8bf7f5634e3fc7,45990683620,1,Python 3.14,2026-11-27T11:27:56Z,fail
+encode/httpx,test_empty_request[trio],19c40efc430becd3815eccb9ce8bf7f5634e3fc7,45990683620,1,Python 3.14,2026-11-27T11:27:56Z,fail
+encode/httpx,test_post,19c40efc430becd3815eccb9ce8bf7f5634e3fc7,45990683620,1,Python 3.14,2026-11-27T11:27:56Z,fail
+encode/httpx,test_verbose,19c40efc430becd3815eccb9ce8bf7f5634e3fc7,45990683620,1,Python 3.14,2026-11-27T11:27:56Z,fail
+encode/httpx,test_100_continue[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_100_continue[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_SSLContext_with_get_request,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_access_content_stream_response[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_access_content_stream_response[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_async_client_new_request_send_timeout[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_async_client_new_request_send_timeout[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_auth,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_base_url,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_binary,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_build_post_request,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_build_request,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_build_request[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_build_request[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_cannot_stream_async_request,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_cannot_stream_sync_request[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_cannot_stream_sync_request[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_connect_timeout[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_connect_timeout[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_delete,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_delete[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_delete[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_download,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_event_hooks_raising_exception,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_follow_redirects,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[asyncio-no-host],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[asyncio-no-scheme],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[asyncio-scheme-not-http(s)],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[no-host],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[no-scheme],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[scheme-not-http(s)],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[trio-no-host],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[trio-no-scheme],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_get_invalid_url[trio-scheme-not-http(s)],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_head,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_head[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_head[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_httpcore_exception_mapping,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_httpcore_lazy_loading,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_json,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_logging_redirect_chain,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_logging_request,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_options,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_options[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_options[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_patch,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_patch[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_patch[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_pool_timeout[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_pool_timeout[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post_byte_iterator,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post_byte_stream,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post_json,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post_json[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_post_json[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_put,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_put[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_put[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_raise_for_status,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_raise_for_status[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_raise_for_status[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_raw_iterator,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_read_timeout[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_read_timeout[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_redirects,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_server_extensions,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_server_extensions[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_server_extensions[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_iterator,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_request[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_request[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_response,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_response[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_stream_response[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_verbose,4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_write_timeout[asyncio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_write_timeout[trio],4574789aa379a2b5ce03b6fd0083e3b30cdf0223,43902530701,1,Python 3.14,2026-11-16T15:59:51Z,fail
+encode/httpx,test_write_timeout[trio],7aee79f4f0b19c517fe9091bf556e4ba14c5ce62,37009481166,1,Python 3.12,2026-10-02T12:53:52Z,fail
+encode/httpx,test_write_timeout[trio],7aee79f4f0b19c517fe9091bf556e4ba14c5ce62,37009481166,2,Python 3.12,2026-10-28T19:53:41Z,fail
+pydantic/pydantic,test_address_invalid[@example.com-There must be something before the @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[f oo.bar@example.com-The email address contains invalid characters before the @-sign],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar-An email address must have an @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@127.0.0.1-The part after the @-sign is not valid. It is not within a valid top-level domain.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@localhost-The part after the @-sign is not valid. It should have a period.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[Homer J. Simpson <homer@thesimpsons.com>-Homer J. Simpson-homer@thesimpsons.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[first.last <first.last@example.com>-first.last-first.last@example.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_email_validator_not_installed,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_name_email,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_string_fails,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test macos-latest / 3.13,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[@example.com-There must be something before the @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[f oo.bar@example.com-The email address contains invalid characters before the @-sign],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar-An email address must have an @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@127.0.0.1-The part after the @-sign is not valid. It is not within a valid top-level domain.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@localhost-The part after the @-sign is not valid. It should have a period.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[Homer J. Simpson <homer@thesimpsons.com>-Homer J. Simpson-homer@thesimpsons.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[first.last <first.last@example.com>-first.last-first.last@example.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_email_validator_not_installed,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_name_email,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_string_fails,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,core / Test with debug build (3.14),2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[@example.com-There must be something before the @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[f oo.bar@example.com-The email address contains invalid characters before the @-sign],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar-An email address must have an @-sign.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@127.0.0.1-The part after the @-sign is not valid. It is not within a valid top-level domain.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_invalid[foobar@localhost-The part after the @-sign is not valid. It should have a period.],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[Homer J. Simpson <homer@thesimpsons.com>-Homer J. Simpson-homer@thesimpsons.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_address_valid[first.last <first.last@example.com>-first.last-first.last@example.com],613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_email_validator_not_installed,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_name_email,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+pydantic/pydantic,test_string_fails,613dde4e08fa08379090325dc1e84f7ca20d9756,48045551054,1,Test ubuntu-latest / pypy3.11,2026-12-08T11:01:18Z,fail
+fastapi/fastapi,tests/test_dependency_models.py::test_classification_is_not_confused_by_id_reuse,d206970f37a41946852faacbedf19d3380c0943a,48143240410,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-12-08T19:33:15Z,fail
+fastapi/fastapi,tests/test_dependency_models.py::test_classification_is_not_confused_by_id_reuse,d206970f37a41946852faacbedf19d3380c0943a,48143240410,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-12-08T19:33:34Z,fail
+fastapi/fastapi,tests/test_dependency_models.py::test_classification_is_not_confused_by_id_reuse,d206970f37a41946852faacbedf19d3380c0943a,48143240410,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-git)",2026-12-08T19:32:48Z,fail
+fastapi/fastapi,tests/test_dependency_models.py::test_classification_is_not_confused_by_id_reuse,d206970f37a41946852faacbedf19d3380c0943a,48143240316,1,test-redistribute,2026-12-08T19:32:28Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py::test_api,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421860,1,test-redistribute,2026-12-02T12:16:25Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_api,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (windows-latest, 3.15t, no-deprecation, highest, starlette-pypi)",2026-12-02T12:16:51Z,fail
+fastapi/fastapi,tests/test_tutorial/test_background_tasks/test_tutorial002.py::test[tutorial002_non_an],8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-git)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py::test_redoc_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-git)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py::test_swagger_ui_oauth2_redirect_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-git)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_static_files/test_tutorial001.py::test_openapi_schema,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-git)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py::test_swagger_ui_oauth2_redirect_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-git)",2026-12-02T12:18:40Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_api,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-git)",2026-12-02T12:18:40Z,fail
+fastapi/fastapi,test_static_files,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-12-02T12:18:09Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_redoc_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-12-02T12:18:09Z,fail
+fastapi/fastapi,tests/test_tutorial/test_static_files/test_tutorial001.py::test_static_files,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-12-02T12:18:09Z,fail
+fastapi/fastapi,test_static_files,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (ubuntu-latest, 3.15t, highest, no-deprecation, coverage)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_api,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (ubuntu-latest, 3.15t, highest, no-deprecation, coverage)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_static_files/test_tutorial001.py::test_static_files,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (ubuntu-latest, 3.15t, highest, no-deprecation, coverage)",2026-12-02T12:16:41Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_api,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-pypi)",2026-12-02T12:16:43Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_redoc_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-pypi)",2026-12-02T12:16:43Z,fail
+fastapi/fastapi,tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_swagger_ui_html,8a1692cd98cfe00519e35da879c4957ee71cf72f,46879421879,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-pypi)",2026-12-02T12:16:43Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],2995cb08304db1616de73dd5ef9ce7a0badaf0f9,46588575991,1,test-redistribute,2026-12-01T06:11:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],2995cb08304db1616de73dd5ef9ce7a0badaf0f9,46588575991,1,test-redistribute,2026-12-01T06:11:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],2c425da1480ab273244716a21acfe63eef37008a,46581468177,1,test-redistribute,2026-12-01T05:14:32Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],2c425da1480ab273244716a21acfe63eef37008a,46581468177,1,test-redistribute,2026-12-01T05:14:32Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],6d60d4b4f5651424f55071efadd476db45ff403d,46581412893,1,test-redistribute,2026-12-01T05:17:16Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],6d60d4b4f5651424f55071efadd476db45ff403d,46581412893,1,test-redistribute,2026-12-01T05:17:16Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],639616946807d30b7ee7a70ca3903d9f0f093f88,46581408986,1,test-redistribute,2026-12-01T05:14:06Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],639616946807d30b7ee7a70ca3903d9f0f093f88,46581408986,1,test-redistribute,2026-12-01T05:14:06Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],3ac0763e4813ffe0cfc69e31761d5bb76e294687,46581409026,1,test-redistribute,2026-12-01T05:14:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],3ac0763e4813ffe0cfc69e31761d5bb76e294687,46581409026,1,test-redistribute,2026-12-01T05:14:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],912318a4f00db003bfbc2aae0c1afb6d7b44c2f3,46581385485,1,test-redistribute,2026-12-01T05:15:24Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],912318a4f00db003bfbc2aae0c1afb6d7b44c2f3,46581385485,1,test-redistribute,2026-12-01T05:15:24Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],15b0387fa8279641ac5c5d42bc3da50abd648def,46581368852,1,test-redistribute,2026-12-01T05:13:38Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],15b0387fa8279641ac5c5d42bc3da50abd648def,46581368852,1,test-redistribute,2026-12-01T05:13:38Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],ad916af64d304ae98ef2628ae2b3887c7524b76a,46581362645,1,test-redistribute,2026-12-01T05:14:12Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],ad916af64d304ae98ef2628ae2b3887c7524b76a,46581362645,1,test-redistribute,2026-12-01T05:14:12Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],77307d8181bc8eb2e26d2d2a33472ed94cdbee1a,46581310778,1,test-redistribute,2026-12-01T05:13:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],77307d8181bc8eb2e26d2d2a33472ed94cdbee1a,46581310778,1,test-redistribute,2026-12-01T05:13:53Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],3e50401b6986ae33ee69b5cbc2ce7973ddde1712,46581304243,1,test-redistribute,2026-12-01T05:14:28Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],3e50401b6986ae33ee69b5cbc2ce7973ddde1712,46581304243,1,test-redistribute,2026-12-01T05:14:28Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],aa1b3639e4db4b8fdf609e41d5d37ad507af5460,46581293403,1,test-redistribute,2026-12-01T05:13:41Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],aa1b3639e4db4b8fdf609e41d5d37ad507af5460,46581293403,1,test-redistribute,2026-12-01T05:13:41Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],dc4177dc0be1fde0495d0fc40709a2492f87f94e,46581284020,1,test-redistribute,2026-12-01T05:13:39Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],dc4177dc0be1fde0495d0fc40709a2492f87f94e,46581284020,1,test-redistribute,2026-12-01T05:13:39Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],1579fb97219972b7273352f45eb4c5e01629524c,46581283049,1,test-redistribute,2026-12-01T05:14:25Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],1579fb97219972b7273352f45eb4c5e01629524c,46581283049,1,test-redistribute,2026-12-01T05:14:25Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],89249e8e4a582b57ef6601d5d770c093509cc5ab,46574992711,1,test-redistribute,2026-12-01T04:20:15Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],89249e8e4a582b57ef6601d5d770c093509cc5ab,46574992711,1,test-redistribute,2026-12-01T04:20:15Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (macos-latest, 3.15t, no-deprecation, highest, starlette-git)",2026-11-29T19:28:18Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-git)",2026-11-29T19:28:19Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (macos-latest, 3.11, lowest-direct, no-deprecation, coverage)",2026-11-29T19:28:19Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-git)",2026-11-29T19:28:37Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (macos-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-11-29T19:28:18Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054141,1,"test (windows-latest, 3.15, no-deprecation, highest, starlette-pypi)",2026-11-29T19:28:18Z,fail
+fastapi/fastapi,tests/test_pr_reviewer_demo.py::test_calculate_average,bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054075,1,test-redistribute,2026-11-29T19:28:09Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054075,1,test-redistribute,2026-11-29T19:28:09Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],bc44d3178febcef2e9ea1bb3d98ffe75aeab5c21,46301054075,1,test-redistribute,2026-11-29T19:28:09Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],3f665eeb8dad03df48663a42fec2877026468762,46282235061,1,test-redistribute,2026-11-29T16:07:41Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],3f665eeb8dad03df48663a42fec2877026468762,46282235061,1,test-redistribute,2026-11-29T16:07:41Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],ba47c9d7a3cfd0b6a61e5befbf40951b2cd4bfff,46241010470,1,test-redistribute,2026-11-29T08:06:18Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],ba47c9d7a3cfd0b6a61e5befbf40951b2cd4bfff,46241010470,1,test-redistribute,2026-11-29T08:06:18Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],19636770e6a14d1bcb3f520b5351f94d6527f6b9,46240907822,1,test-redistribute,2026-11-29T08:05:02Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],19636770e6a14d1bcb3f520b5351f94d6527f6b9,46240907822,1,test-redistribute,2026-11-29T08:05:02Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],2c99aedee4fd84eff21d72eee65737141322018c,46176502702,1,test-redistribute,2026-11-28T18:33:29Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],2c99aedee4fd84eff21d72eee65737141322018c,46176502702,1,test-redistribute,2026-11-28T18:33:29Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],5cc204465c7dcb77ad1fa14fe50f292ddcf1a32a,46142192524,1,test-redistribute,2026-11-28T11:56:10Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],5cc204465c7dcb77ad1fa14fe50f292ddcf1a32a,46142192524,1,test-redistribute,2026-11-28T11:56:10Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],4aec46c8bcb1725e258244d552a65df04b1da558,46142185063,1,test-redistribute,2026-11-28T11:57:21Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],4aec46c8bcb1725e258244d552a65df04b1da558,46142185063,1,test-redistribute,2026-11-28T11:57:21Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],25d937b48e7474757bffa978d98218ff1dcc51e7,46142102096,1,test-redistribute,2026-11-28T11:55:37Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],25d937b48e7474757bffa978d98218ff1dcc51e7,46142102096,1,test-redistribute,2026-11-28T11:55:37Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],ece10010a98b03f8c5663cb1e7691666c5cc20d6,46142094645,1,test-redistribute,2026-11-28T11:54:55Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],ece10010a98b03f8c5663cb1e7691666c5cc20d6,46142094645,1,test-redistribute,2026-11-28T11:54:55Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],e4b642909c64077fc167d31eb95975fc1e773352,46142088710,1,test-redistribute,2026-11-28T11:54:49Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],e4b642909c64077fc167d31eb95975fc1e773352,46142088710,1,test-redistribute,2026-11-28T11:54:49Z,fail
+fastapi/fastapi,tests/test_sse.py::test_keepalive_ping_sync,e4b642909c64077fc167d31eb95975fc1e773352,46142088779,1,"test (macos-latest, 3.11, lowest-direct, no-deprecation, coverage)",2026-11-28T11:55:10Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],126e6507057a2379f960fb39f8e892bc22301b28,46134572650,1,test-redistribute,2026-11-28T10:18:50Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],126e6507057a2379f960fb39f8e892bc22301b28,46134572650,1,test-redistribute,2026-11-28T10:18:50Z,fail
+fastapi/fastapi,tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],15d453e3374445ecdb9a20327112b2406f64067a,46118678654,1,test-redistribute,2026-11-28T06:53:28Z,fail
+fastapi/fastapi,tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],15d453e3374445ecdb9a20327112b2406f64067a,46118678654,1,test-redistribute,2026-11-28T06:53:28Z,fail
+fastapi/fastapi,tests/test_sse.py::test_keepalive_ping_async,bb7169d1a945336c79659be21b7e2ea61ca794f9,48608972125,1,"test (windows-latest, 3.12, lowest-direct, no-deprecation, coverage)",2026-12-10T17:52:12Z,fail
+fastapi/fastapi,tests/test_sse.py::test_keepalive_ping_async,bb7169d1a945336c79659be21b7e2ea61ca794f9,48608972125,2,"test (windows-latest, 3.12, lowest-direct, no-deprecation, coverage)",2026-12-10T17:58:18Z,pass

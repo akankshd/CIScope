@@ -1,0 +1,18 @@
+test_name,repo,runs,commits_with_retries,retry_flips,retry_flip_rate,flip_rate,flaky_score
+tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic],fastapi/fastapi,26,0,0,0.0,0.0,0.0
+tests/test_telemetry/test_integrations.py::test_current_sentry[1.0],fastapi/fastapi,26,0,0,0.0,0.0,0.0
+tests/test_pr_reviewer_demo.py::test_calculate_average,fastapi/fastapi,7,0,0,0.0,0.0,0.0
+tests/test_requests.py::TestRequests::test_https_warnings,psf/requests,5,2,0,0.0,0.0,0.0
+tests/test_dependency_models.py::test_classification_is_not_confused_by_id_reuse,fastapi/fastapi,4,0,0,0.0,0.0,0.0
+tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py::test_api,fastapi/fastapi,4,0,0,0.0,0.0,0.0
+test_write_timeout[trio],encode/httpx,3,1,0,0.0,0.0,0.0
+test_address_invalid[@example.com-There must be something before the @-sign.],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_invalid[f oo.bar@example.com-The email address contains invalid characters before the @-sign],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_invalid[foobar-An email address must have an @-sign.],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_invalid[foobar@127.0.0.1-The part after the @-sign is not valid. It is not within a valid top-level domain.],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_invalid[foobar@localhost-The part after the @-sign is not valid. It should have a period.],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_valid[Homer J. Simpson <homer@thesimpsons.com>-Homer J. Simpson-homer@thesimpsons.com],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_address_valid[first.last <first.last@example.com>-first.last-first.last@example.com],pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_email_validator_not_installed,pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_name_email,pydantic/pydantic,3,0,0,0.0,0.0,0.0
+test_string_fails,pydantic/pydantic,3,0,0,0.0,0.0,0.0

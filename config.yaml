@@ -1,0 +1,37 @@
+repos:
+  - pallets/flask
+  - psf/requests
+  - encode/httpx
+  - pydantic/pydantic
+  - fastapi/fastapi
+
+fetch:
+  max_runs_per_repo: 100
+  max_jobs_per_run: 6
+  success_pages: 3
+  max_failures_per_job: 10
+  min_rate_limit: 50
+
+paths:
+  raw_dir: data/raw
+  failures_csv: data/processed/failures.csv
+  test_runs_csv: data/processed/test_runs.csv
+  embeddings: data/processed/embeddings.npy
+  embedding_ids: data/processed/embedding_ids.csv
+  root_causes: data/labels/root_causes.csv
+  queries: data/labels/queries.csv
+  results_dir: results
+
+retrieval:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  k_values: [5, 10]
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  rrf_k: 60
+  fusion_depth: 50
+  alphas: [0.3, 0.5, 0.7]
+
+flakiness:
+  min_runs: 3
+  retry_weight: 0.7
+  flip_weight: 0.3
